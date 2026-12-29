@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aashir Ahmed | Python, Machine Learning and Computer Vision Developer</title>
+<meta name="description" content="Portfolio of Aashir Ahmed, a Computer Science student and Python developer in Wah Cantt, Pakistan, working in machine learning, deep learning and computer vision.">
+<link rel="canonical" href="https://aashir721.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Aashir Ahmed | Python, ML and Computer Vision Developer">
+<meta property="og:description" content="Projects, skills, experience and certificates of Aashir Ahmed.">
+<meta property="og:url" content="https://aashir721.github.io/">
+<meta property="og:image" content="https://aashir721.github.io/photo.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%238a4b23'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='15' font-weight='700' text-anchor='middle' fill='white'%3EAA%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script>
+  // Set the theme before the page draws: the saved choice, else the device setting.
+  let saved;
+  try { saved = localStorage.getItem("theme"); } catch {}
+  document.documentElement.dataset.theme = saved || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Aashir Ahmed",
+  "url": "https://aashir721.github.io/",
+  "image": "https://aashir721.github.io/photo.jpg",
+  "jobTitle": "Python and Machine Learning Developer",
+  "alumniOf": "University of Wah",
+  "sameAs": [
+    "https://github.com/aashir721",
+    "https://www.linkedin.com/in/aashir-ahmed-778122351",
+    "https://www.fiverr.com/this_is_aashir"
+  ]
+}
+</script>
+</head>
+<body>
+<div class="layout" id="top">
+  <header class="side">
+    <div>
+      <h1>Aashir Ahmed</h1>
+      <p class="role">Python and Machine Learning Developer</p>
+      <p class="lead">Building AI solutions from data to deployment.</p>
+      <nav aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="side-foot">
+      <p class="social">
+        <a href="https://github.com/aashir721" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/aashir-ahmed-778122351" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.fiverr.com/this_is_aashir" target="_blank" rel="noopener">Fiverr</a>
+      </p>
+      <button id="theme" type="button"></button>
+    </div>
+  </header>
+
+  <main>
+    <img class="photo" src="photo.jpg" alt="Aashir Ahmed" width="640" height="640">
+    <section id="about" aria-label="About"><h2>About</h2><div id="about-text"></div></section>
+    <section id="experience">
+      <h2>Experience</h2><div id="experience-list"></div>
+      <h2 class="sub">Education</h2><div id="education-list"></div>
+    </section>
+    <section id="projects"><h2>Projects</h2><div id="project-list"></div></section>
+    <section id="skills"><h2>Skills</h2><div id="skill-list"></div></section>
+    <section id="certificates"><h2>Certificates</h2><ul id="certificate-list"></ul></section>
+
+    <section id="ask">
+      <h2>Ask my portfolio</h2>
+      <p class="note">A small retrieval search, the first step of RAG. It finds matching passages on this page; no AI model writes the answer.</p>
+      <form id="ask-form">
+        <input id="ask-input" type="search" required aria-label="Your question" placeholder="What projects have you built?">
+        <button class="btn" type="submit">Ask</button>
+      </form>
+      <div id="ask-examples">
+        <button type="button">Projects with Flask</button>
+        <button type="button">Internship experience</button>
+        <button type="button">Education</button>
+        <button type="button">How can I hire you?</button>
+      </div>
+      <div id="ask-results" aria-live="polite"></div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Available for freelance projects and remote jobs.</p>
+      <ul class="contact">
+        <li><span>Email</span><div><a href="mailto:aashirahmed2004@gmail.com">aashirahmed2004@gmail.com</a><button id="copy-email" type="button" data-email="aashirahmed2004@gmail.com">Copy</button></div></li>
+        <li><span>WhatsApp</span><a href="https://wa.me/923446018353" target="_blank" rel="noopener">+92 344 6018353</a></li>
+        <li><span>Location</span><div>Wah Cantt, Pakistan</div></li>
+      </ul>
+    </section>
+
+    <footer>© Aashir Ahmed</footer>
+  </main>
+</div>
+<dialog id="viewer" aria-label="Picture">
+  <form method="dialog"><button class="btn">Close ✕</button></form>
+  <img src="data:," alt="">
+</dialog>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="features.js"></script>
+</body>
+</html>

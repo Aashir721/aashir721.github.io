@@ -1,0 +1,100 @@
+:root {
+  color-scheme: light;
+  --bg: #f4ece2; --card: #fdf8f2; --ink: #3a2417; --soft: #6f5646;
+  --line: #dfcdba; --accent: #8a4b23;
+  --mono: ui-monospace, "Cascadia Code", Consolas, monospace;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #24170f; --card: #332217; --ink: #f5e8da; --soft: #c4ab96;
+  --line: #4a3425; --accent: #e0a96d;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--soft); font: 16px/1.7 system-ui, "Segoe UI", sans-serif; overflow-wrap: anywhere; }
+a { color: var(--ink); }
+a:hover { color: var(--accent); }
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+ul { list-style: none; }
+h1, h2, h3, strong { color: var(--ink); }
+
+/* Two columns: the introduction stays in place while the content scrolls. */
+.layout { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 9fr); gap: 48px; max-width: 1240px; margin: 0 auto; padding: 0 32px; }
+.side { position: sticky; top: 0; height: 100vh; display: flex; flex-direction: column; justify-content: space-between; gap: 24px; padding: 72px 0 48px; }
+h1 { font-size: clamp(34px, 3.6vw, 44px); line-height: 1.1; letter-spacing: -0.03em; }
+.role { font-size: 17px; font-weight: 600; color: var(--ink); margin-top: 10px; }
+.lead { max-width: 320px; margin-top: 12px; }
+nav { margin-top: 48px; display: flex; flex-direction: column; align-items: flex-start; }
+nav a { display: flex; align-items: center; gap: 14px; padding: 8px 0; text-decoration: none; color: var(--soft); font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+nav a::before { content: ""; width: 32px; height: 1px; background: currentColor; transition: width 0.2s; }
+nav a:hover, nav a.active { color: var(--ink); }
+nav a:hover::before, nav a.active::before { width: 64px; }
+.side-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; }
+.social { display: flex; flex-wrap: wrap; gap: 20px; font-size: 14px; font-weight: 600; }
+.social a { text-decoration: none; }
+#theme, .btn, #copy-email, #ask-examples button { font: 13px system-ui, "Segoe UI", sans-serif; color: var(--ink); background: transparent; border: 1px solid var(--line); border-radius: 6px; padding: 5px 12px; cursor: pointer; }
+#theme:hover, .btn:hover, #copy-email:hover, #ask-examples button:hover { border-color: var(--accent); color: var(--accent); }
+
+main { padding-top: 72px; }
+.photo { display: block; width: 240px; height: 240px; max-width: 100%; object-fit: cover; border-radius: 50%; border: 3px solid var(--accent); padding: 5px; margin: -24px 0 40px auto; }
+section { padding-bottom: 88px; scroll-margin-top: 72px; }
+h2 { font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 24px; }
+h2.sub { margin-top: 48px; }
+h3 { font-size: 16px; line-height: 1.4; }
+section p + p { margin-top: 14px; }
+
+/* Experience, education and projects share one row style. */
+.row { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 16px; padding: 18px; margin: 0 -18px; border: 1px solid transparent; border-radius: 10px; }
+.row:hover { background: var(--card); border-color: var(--line); }
+.row + .row { margin-top: 8px; }
+.date { font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; padding-top: 3px; }
+.row p { font-size: 14px; margin-top: 6px; }
+.row > div > p.place { margin-top: 2px; }
+.row a { display: inline-block; margin-top: 10px; font-size: 14px; font-weight: 600; }
+
+.row a.shot { display: block; width: 100%; max-width: 240px; margin: 0; }
+.shot img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; border: 1px solid var(--line); border-radius: 8px; }
+.shot:hover img { border-color: var(--accent); }
+
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.row p.chips { margin-top: 12px; }
+.chips span { font-size: 12px; font-weight: 600; color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, transparent); border-radius: 999px; padding: 3px 12px; }
+.skill-row { display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 16px; padding: 12px 0; }
+.skill-row h3 { font-size: 14px; }
+
+#certificate-list li { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 20px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+#certificate-list a { font-size: 15px; font-weight: 600; text-decoration: none; }
+#certificate-list a::after { content: " ↗"; }
+#certificate-list span { font-size: 13px; }
+#viewer { margin: auto; max-width: min(92vw, 900px); max-height: 92vh; padding: 12px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; }
+#viewer::backdrop { background: rgb(0 0 0 / 0.75); }
+#viewer form { text-align: right; margin-bottom: 10px; }
+#viewer img { display: block; max-width: 100%; max-height: calc(92vh - 80px); margin: 0 auto; }
+
+.note { font-size: 14px; margin-bottom: 14px; }
+#ask-form { display: flex; gap: 8px; }
+#ask-input { flex: 1; min-width: 0; font: inherit; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 9px 14px; }
+#ask-examples { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+#ask-results { margin-top: 14px; }
+#ask-results article { background: var(--card); border-left: 3px solid var(--accent); border-radius: 0 6px 6px 0; padding: 14px 18px; margin-bottom: 10px; color: var(--ink); }
+#ask-results a { display: inline-block; margin-top: 6px; font-size: 13px; color: var(--accent); }
+
+.contact { margin-top: 16px; }
+.contact li { display: grid; grid-template-columns: 100px minmax(0, 1fr); gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.contact div { color: var(--ink); }
+#copy-email { margin-left: 10px; }
+footer { padding-bottom: 40px; font-size: 13px; }
+
+@media (max-width: 860px) {
+  .layout { grid-template-columns: minmax(0, 1fr); gap: 0; padding: 0 22px; }
+  .side { position: static; height: auto; padding: 40px 0 56px; }
+  nav { display: none; }
+}
+@media (max-width: 520px) {
+  .row, .skill-row { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } nav a::before { transition: none; } }
+
+/* Show more: hidden rows must stay hidden even though rows set their own display. */
+[hidden] { display: none !important; }
+.more { margin-top: 18px; }
